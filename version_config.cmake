@@ -31,7 +31,7 @@ else()
 endif()
 # 1.86 dropped boost::process::child, causing gadgetron build failures
 set(Boost_VERSION 1.85.0)
-set(Boost_URL http://downloads.sourceforge.net/project/boost/boost/${Boost_VERSION}/boost_1_85_0.zip)
+set(Boost_URL https://archives.boost.io/release/${Boost_VERSION}/boost_1_85_0.zip)
 set(Boost_MD5 90c1ca9bd3c29016b90c5a01ffc2cac1)
 
 
